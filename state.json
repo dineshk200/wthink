@@ -1,36 +1,36 @@
 {
   "channel1": {
     "field1": {
-      "value": 7.14,
+      "value": 7.13,
       "direction": -1,
-      "remaining": 1
+      "remaining": 0
     },
     "field3": {
-      "value": 0.036091,
+      "value": 0.036737,
       "direction": 1,
-      "remaining": 2
+      "remaining": 1
     },
     "field4": {
       "value": 35.979156,
       "direction": 0,
-      "remaining": 1
+      "remaining": 0
     }
   },
   "channel2": {
     "field1": {
       "value": 7.47,
       "direction": 0,
-      "remaining": 1
+      "remaining": 0
     },
     "field3": {
-      "value": 0.021285,
+      "value": 0.020849,
       "direction": -1,
-      "remaining": 2
+      "remaining": 1
     },
     "field4": {
       "value": 39.65481,
       "direction": 0,
-      "remaining": 3
+      "remaining": 2
     }
   }
 }
